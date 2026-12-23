@@ -7,6 +7,7 @@ We work with wholesale buyers, distributors and private-label brands on cage siz
 ## Wholesale notes
 
 - [Wholesale Custom Dog Cages Manufacturer in China: What I Check Before Quoting a Bulk Order](wholesale-custom-dog-cages-manufacturer-in-china.md)
+- [Wholesale Bird Cages in Bulk: How I Check Bar Spacing Before a Container Order](wholesale-bird-cages-in-bulk.md)
 
 ## Official website
 
