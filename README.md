@@ -11,6 +11,7 @@ We work with wholesale buyers, distributors and private-label brands on cage siz
 - [Wholesale Hamster Cages Bulk Supplier: What I Measure Before Packing a Trial Order](wholesale-hamster-cages-bulk-supplier.md)
 - [Wholesale Collapsible Dog Crates Bulk: How I Check the Fold Before Shipping](wholesale-collapsible-dog-crates-bulk.md)
 - [Wholesale Parrot Cages Bulk Supplier: How I Check Welds and Coating Before a Container Order](wholesale-parrot-cages-bulk-supplier.md)
+- [Wholesale Rabbit Cages Bulk Supplier: How I Check Floor Wire and Tray Fit Before Packing](wholesale-rabbit-cages-bulk-supplier.md)
 
 ## Official website
 
