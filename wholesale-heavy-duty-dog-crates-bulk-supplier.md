@@ -1,0 +1,13 @@
+# Wholesale Heavy Duty Dog Crates Bulk Supplier: How I Check Wire Thickness and Door Locks
+
+When a buyer sends me a photo of a heavy duty dog crate and asks for a bulk price, I do not quote from the photo alone. Two crates can look the same on a phone screen and behave very differently after a few weeks in a store or a customer's home. The first thing I ask is what size dog the crate is really built for, and whether it will be sold as a folding crate or a fixed welded frame. That answer changes the wire, the door, and the packing.
+
+Wire thickness is where many quotations quietly differ. For a small breed crate, a lighter wire can be enough and keeps freight sensible. For a large, strong dog, I check the main frame wire and the door wire separately, because the door takes most of the pushing. If a buyer wants a lower price, I would rather explain where weight can come out safely than thin every part and hope nobody notices. A crate that bends at the door creates returns, and returns cost a wholesaler more than a small difference in the factory price.
+
+Next I look at the locks. One simple latch is fine for a calm dog, but a heavy duty model usually needs a latch that cannot be lifted by a paw from inside. I open and close the sample door many times, check that it sits flat in the frame, and look at the welds around the hinges. Coating matters here too. If the powder coating is already chipped around the latch before shipping, it will look worse after transport, and the buyer will hear about it first.
+
+Packing is the third check. A fixed crate ships a lot of air, so flat packing or folding design can decide whether a container order makes sense. I measure the folded or knocked-down carton, not just the assembled size, and I confirm how many cartons fit without crushing the bottom layer. Buyers sometimes compare only unit prices, then find the freight difference later. I prefer to put the carton size and loading quantity next to the price from the start.
+
+Before I confirm a bulk order, I also ask about the tray. A removable plastic tray is easy to clean, but it has to slide without forcing and sit flat under the floor grid. If the buyer wants a metal tray or no tray, that should be decided before production, not after the cartons are sealed.
+
+If you are comparing suppliers, send the assembled size, wire thickness you expect, door style, and target quantity together. With those four points, I can tell you honestly whether the design fits your market and what it will cost to land. You can see the dog cage range we make at [wholesale heavy duty dog crates from KAIYU](https://kaiyupetcage.com).
