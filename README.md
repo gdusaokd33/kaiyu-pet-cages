@@ -14,6 +14,7 @@ We work with wholesale buyers, distributors and private-label brands on cage siz
 - [Wholesale Rabbit Cages Bulk Supplier: How I Check Floor Wire and Tray Fit Before Packing](wholesale-rabbit-cages-bulk-supplier.md)
 - [Wholesale Guinea Pig Cages Bulk Supplier: How I Check Floor Space and Tray Depth](wholesale-guinea-pig-cages-bulk-supplier.md)
 - [Wholesale Heavy Duty Dog Crates Bulk Supplier: How I Check Wire Thickness and Door Locks](wholesale-heavy-duty-dog-crates-bulk-supplier.md)
+- [Wholesale Ferret Cages Bulk Supplier: How I Check Door Latches and Tray Pull-Out](wholesale-ferret-cages-bulk-supplier.md)
 
 ## Official website
 
