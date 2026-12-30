@@ -1,0 +1,13 @@
+# Wholesale Ferret Cages Bulk Supplier: How I Check Door Latches and Tray Pull-Out
+
+I spend a lot of my week walking the line with a tape measure in one pocket and a sample latch in the other. Ferret cages look simple from a photo, but buyers who order in bulk usually ask me the same three things first: will the doors stay shut, will the tray slide out without lifting the whole cage, and will the wire spacing keep a young ferret from pushing its head through.
+
+The door is where I start. A ferret works at a latch with its paws, so a loose hook that feels fine on a rabbit cage is not good enough here. I close each door on the sample and push from the inside, then pull the frame slightly to see if the gap opens. If the door frame flexes enough for the latch to ride up, we add a cross wire or change the latch position before we quote the bulk run. It is a small change on paper, but fixing it after powder coating means stripping finished cages, and nobody wants that cost.
+
+Next I check the tray. Retail staff clean these cages every day, so a tray that sticks will come back as a complaint even if the cage itself is strong. I slide the tray in and out ten times, once empty and once with weight in it. The tray should move with one hand and sit flat when it is pushed home. If the side rails are a little tight, we adjust them on the jig rather than telling the buyer to pull harder.
+
+Wire spacing is the third check. For ferrets I keep the gaps tighter than on a general small animal cage, and I measure in several places, not just the front panel. Wire can drift a few millimetres near a bend, and that is exactly where an animal tests it. I also run a hand along the inside welds. A sharp point that I can feel with a fingertip will cut bedding bags and annoy customers, so those pieces go back for grinding before coating.
+
+When a buyer sends me a photo of a cage they already sell, I do not just copy the outside size. I ask how it is packed, whether the shelves come out, and if they want casters or a fixed base. Flat packing saves real money on a container, but only if the shelves and ramps nest properly and the carton does not crush the tray. We test pack one unit, weigh the carton, and measure it before we confirm the loading quantity. Guessing carton size is how a good price turns into a bad landed cost.
+
+If you are comparing suppliers for your next order, ask each factory how they test the latch, the tray and the spacing, not only what the unit price is. You can see the range we build at [wholesale small pet cages](https://kaiyupetcage.com) and send us the size you sell now for a like-for-like check.
