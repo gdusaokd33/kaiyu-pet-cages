@@ -1,0 +1,13 @@
+# Wholesale Cat Cages Bulk Supplier: How I Check Shelf Levels and Door Width Before Packing
+
+When a buyer asks me for cat cages in bulk, the first thing I look at is not the photo. Photos hide the two things that cause trouble later: how the shelves sit inside, and whether the door is wide enough to clean the cage without taking it apart.
+
+I start with the shelf levels. A cat cage with two or three platforms looks simple, but the height between each level decides whether an adult cat can stand, turn, and jump without hitting the wire above. If the gap is too tight, the buyer gets returns. If it is too open, the cage feels empty and the shelves do less work. On our floor I put a sample together, check each platform with a tape, and shake it by hand. A platform that moves or rattles will only get worse after a container ride and a few months in someone's home.
+
+Next I check the door. A narrow door is fine for a cat, but not for the person who has to reach in with a litter tray, a bowl, or a cleaning cloth. I open every door on the sample, reach to the back corners, and make sure the latch closes cleanly without forcing it. Latches are small parts, and small parts are where bulk orders go wrong. One weak latch design repeated over five hundred cages becomes five hundred complaints, so I would rather catch it on one sample than explain it after shipping.
+
+Then I look at the wire and coating. Cat cages get scratched, washed, and moved around, so the powder coating has to cover the welds properly, especially at the corners where wire meets wire. I run a hand over the inside edges to feel for sharp points. A cage can look perfect in a catalogue and still cut a customer's hand the first time they assemble it. That is the kind of detail a factory should find before the buyer does.
+
+Packing is the last check. Shelves, ladders, trays, and side panels all have to fold or stack flat, because empty space in a carton is freight money the buyer pays for nothing. I check how the panels nest, whether the tray protects the coating or rubs against it, and whether the carton closes without bulging. A bulging carton stacks badly in a container and arrives crushed.
+
+None of this is complicated. It is just slower than quoting from a picture. But when I quote a bulk order, I want the price to match a cage I have actually stood in front of, opened, measured, and packed. Buyers comparing [wholesale cat cages](https://kaiyupetcage.com) from different factories usually find the real difference is not the first price they are given, but how many of these small checks were done before that price was sent.
