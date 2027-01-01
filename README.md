@@ -16,6 +16,7 @@ We work with wholesale buyers, distributors and private-label brands on cage siz
 - [Wholesale Heavy Duty Dog Crates Bulk Supplier: How I Check Wire Thickness and Door Locks](wholesale-heavy-duty-dog-crates-bulk-supplier.md)
 - [Wholesale Ferret Cages Bulk Supplier: How I Check Door Latches and Tray Pull-Out](wholesale-ferret-cages-bulk-supplier.md)
 - [Wholesale Cat Cages Bulk Supplier: How I Check Shelf Levels and Door Width Before Packing](wholesale-cat-cages-bulk-supplier.md)
+- [Wholesale Dog Playpens Bulk Supplier: How I Check Panel Joints Before a Container Order](wholesale-dog-playpens-bulk-supplier.md)
 
 ## Official website
 
